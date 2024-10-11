@@ -1,1 +1,9 @@
-Group progress during week 6
+Group progress week 6
+
+
+During the week we tried to get the autonomous vehicles working in the Unity world. To achieve this we worked out where we want to drive in the map and planned the routes accordingly for both vehicles. In the picture below, the red line is for the first AV and the green line is the route for the second AV. Also, we tried to figure out how to get both autonomous vehicles driving in the same map at the same time without driving into each other. To avoid collisions, we plan to time the driving of the autonomous vehicles. In our opinion, this is the easiest way to solve this and for the scenario, it is good enough to do this. However, getting both vehicles to drive at the same time in one map is still not succeeded. Therefore, next week we still need to look into this. In the situation that we do not manage to solve it we plan to just let one person drive the second vehicle in the demonstration pretending it is an AV. In that way, we can still work out our scenario.
+
+![WhatsApp Image 2024-10-08 at 10 11 43_7ba7c9f7](https://github.com/user-attachments/assets/495c430c-0693-44e8-b27c-985e767641dc)
+
+
+Besides the AV route planning and driving in Unity, we also worked on the screens for communication with other road users and passengers inside the AV. Therefore, we need screens that can show messages. For the trust of passengers inside the AV, they must know what the vehicle is going to do. Therefore, we implemented an internal screen in the vehicle. This can show what the vehicle is going to do when encountering the intersection and the passenger crosswalk. In terms of human-centered design, we changed the color of the message on the outside screen from green to red. In this way, the communication is better readable for other road users and pedestrians. After adding the screen on the inside we looked into other interior options that we could change to improve the comfort of the passengers, therefore we changed the interior seating to leather seats. For people, comfier seating can become more important if they are driven in a car then having to drive it themselves.
