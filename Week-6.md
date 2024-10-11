@@ -1,0 +1,1 @@
+Group progress during week 6
