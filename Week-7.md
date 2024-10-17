@@ -14,3 +14,12 @@ AV1 (red) => inside shot, massage on the screen
 
 In between the shots => explanation of the human-centered design features included in the project
 
+Human-centered design and theories involved within the project: 
+
+
+
+
+
+
+
+
