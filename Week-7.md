@@ -16,6 +16,16 @@ In between the shots => explanation of the human-centered design features includ
 
 Human-centered design and theories involved within the project: 
 
+- Use of LIDARS, RADARS and cameras 
+-Smart infrastructure : smart zebra crossings 
+-Adaptive HUD
+-Centralized networks (V2N)
+-Privacy/Cybersecurity
+-Ergonomics
+-ethical decision making
+- Cognitive loading reduction
+-Environmental awareness and perceptive abilities  
+
 
 
 
